@@ -4,13 +4,15 @@
 
 ## Före
 
-*Klistra in tabellen från `npm run perf -- --fore`, körd innan ni ändrade något. Filen `perf-fore.json` committas.*
+Mätt med `node scripts/perf.mjs --fore` mot originalappen i Docker Compose,
+bakom nginx på http://localhost:3001. En körning per sida.
+Kommandot kör samma mätskript som `npm run perf`, med flaggan direkt till Node.
 
 | Sida | LCP | CLS | JavaScript | Bilder | Totalt |
 |---|---|---|---|---|---|
-| Startsidan | | | | | |
-| En guide | | | | | |
-| En tur | | | | | |
+| Startsidan | 18,9 s | 0,13 | 210 kB | 5261 kB | 5507 kB |
+| En guide | 8 s | 0 | 208 kB | 1099 kB | 1319 kB |
+| En tur | 3,6 s | 0,02 | 334 kB | 0 kB | 348 kB |
 
 **Vad som är LCP-elementet på startsidan:** *(DevTools → Performance → Local metrics)*
 
