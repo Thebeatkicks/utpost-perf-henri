@@ -74,7 +74,7 @@ Gzip gav ingen minskning av bildvikten: startsidans bilder låg kvar på 5261 kB
 
 Turens CLS ligger runt 0,02, under gränsen 0,1. Rapporten pekade på förflyttning av logglistan. Höjdprofilen och loggarna behölls, och vi prioriterade först den layoutförskjutning som bröt budgeten.
 
-Inget separat försök som förkastades efter en oförändrad eller sämre mätning har ännu genomförts. Observationerna ovan är verkliga, men ersätter inte ett sådant försök om läraren kräver det enligt steg 4.
+Vi testade även gzip_comp_level 9 i stället för 6, byggde om klienten och mätte. Nivå 9 verifierades i den körande containerns nginx-konfiguration. Resultatet var fortfarande 437 poäng. Avrundad JavaScriptvikt var 80/80/121 kB och totalvikt 230/113/132 kB för startsida/guide/tur, samma som vid nivå 6. Turens LCP gick från 2,4 till 2,5 s i den enskilda mätningen; det räcker inte för att dra slutsatsen att nivå 9 orsakar en försämring. Ingen vinst syntes i de avrundade vikterna eller poängen. Vi återställde därför nivå 6. Vi har inte visat att antalet byte är exakt identiskt och har inte mätt serverns CPU-kostnad.
 
 ## Budget för teamets Utpost
 
