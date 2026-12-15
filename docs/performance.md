@@ -26,7 +26,7 @@ Alla ändringar hör till [PR #1](https://github.com/Thebeatkicks/utpost-perf-he
 | Guidebilder, commit `4dd011b` | Sex JPEG-bilder var 2400 × 1600 och ungefär 1 MB vardera. Minskade till 1200 × 800 och JPEG-kvalitet 75 med Sharp. | Startsidan: bilder 5261 → 115 kB, totalvikt 5377 → 230 kB jämfört med efter gzip. | 437 |
 | Reserverat bildutrymme | Lighthouse pekade ut en kortbild utan mått som orsak till layoutförskjutning. Lade till width/height och height: auto på startsidans kortbilder och guidebilden. | Startsidan: CLS 0,13 → 0. Senaste guiden: 0 → 0; samma risk åtgärdades där förebyggande. | 437 |
 
-CLS-fixen förbättrade stabiliteten utan fler poäng: poängen räknar bara procentuell förbättring av JavaScript och totalvikt. Bildmotiven, filnamnen och innehållet behölls. Visuell granskning av bildkvaliteten behöver bekräftas manuellt.
+CLS-fixen förbättrade stabiliteten utan fler poäng: poängen räknar bara procentuell förbättring av JavaScript och totalvikt. Bildmotiven, filnamnen och innehållet behölls. Bildkvaliteten har även granskats manuellt på startsidan och guidesidan och bedömts som bra.
 
 ## Efter
 

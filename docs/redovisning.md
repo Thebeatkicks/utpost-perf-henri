@@ -49,4 +49,4 @@ Startsidan väger nu cirka 230 kB. Den lokala budgetkontrollen är grön och tes
 - Lokal grön budget är inte samma sak som verifierat grön CI.
 - Ett enstaka lägre LCP-värde bevisar inte exakt samma tidsförbättring vid varje laddning.
 - Försöket vi lät vara: gzip-nivå 9 gav samma avrundade vikter och 437 poäng som nivå 6, så vi återställde nivå 6. Vi påstår inte att exakta byte var identiska eller att serverns CPU-kostnad mättes.
-- Bildkvaliteten behöver också granskas visuellt; lägre byteantal räcker inte som kvalitetskontroll.
+- Bildkvaliteten har granskats visuellt på startsidan och guidesidan och bedömts som bra; lägre byteantal var inte den enda kontrollen.
