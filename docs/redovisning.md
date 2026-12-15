@@ -6,7 +6,7 @@
 - Öppna den ursprungliga röda körningen: https://github.com/Thebeatkicks/utpost-perf-henri/actions/runs/49635368034
 - Välj Prestanda och fäll ut Budgeten. Visa expected och found för startsidans total-byte-weight.
 - Ha docs/performance.md och perf-fore.json på main tillgängliga.
-- Visa den senaste gröna Prestanda-körningen först när den faktiskt är verifierad. Kontrollera även Kvalitet.
+- Visa grönt Prestanda och Kvalitet för commit f382fcd: https://github.com/Thebeatkicks/utpost-perf-henri/actions/runs/49649495760/job/152918048713
 
 ## Kort presentation, cirka 90 sekunder
 
@@ -16,7 +16,7 @@ Sedan lade jag till en budget för totalvikt, JavaScript, CLS och LCP och ett jo
 
 Jag gjorde tre ändringar och mätte efter varje. Gzip minskade JavaScript från 210 till 80 kB på startsidan. Mindre och komprimerade JPEG-bilder minskade startsidans bildvikt från 5261 till 115 kB. Sedan lade jag till bildmått så att webbläsaren reserverar utrymme före laddning. Det minskade startsidans CLS från 0,13 till 0.
 
-Startsidan väger nu cirka 230 kB. Den lokala budgetkontrollen är grön och tester, lint, typkontroll och formatkontroll passerar. Mätningen ger 437 poäng. Jag visar separat om den senaste CI-körningen också är grön.
+Startsidan väger nu cirka 230 kB. Den lokala budgetkontrollen är grön och tester, lint, typkontroll och formatkontroll passerar. Mätningen ger 437 poäng och grönt Prestanda i CI ger 100 bonuspoäng, totalt 537. Prestanda och Kvalitet är gröna för commit f382fcd. Säkerhet är fortfarande rött på ett kritiskt audit-fynd i MongoDB-drivrutinen, så jag påstår inte att hela CI är grön.
 
 ## Frågor att kunna svara på
 
@@ -42,7 +42,7 @@ Startsidan väger nu cirka 230 kB. Den lokala budgetkontrollen är grön och tes
 
 **Blockerar ett rött jobb alltid merge?** Nej. GitHub behöver branch protection eller en ruleset som kräver Prestanda. I labbrepot låter jag PR:en vara öppen enligt instruktionen.
 
-**Varför gav CLS-fixen inga fler poäng?** Poängen räknar förbättring av JavaScript och totalvikt på tre sidor. CLS ingår i budgeten men inte i poängformeln. Grönt Prestanda i CI ger 100 bonuspoäng, alltså 537 om det verifieras.
+**Varför gav CLS-fixen inga fler poäng?** Poängen räknar förbättring av JavaScript och totalvikt på tre sidor. CLS ingår i budgeten men inte i poängformeln. Grönt Prestanda i CI ger 100 bonuspoäng. Det är verifierat för f382fcd: totalt 537 utifrån den lokala mätningen.
 
 ## Var noga med dessa skillnader
 

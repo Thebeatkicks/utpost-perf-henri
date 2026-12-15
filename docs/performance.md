@@ -42,7 +42,7 @@ Förbättring mot perf-fore.json: 437 poäng. LCP-värdena är enskilda mätning
 
 Budgetkontrollen gav exitkod 0 lokalt. Alla 23 tester, lint och typkontroll gick igenom. Prettier rapporterade först ett formateringsfel i HomeView.vue; efter automatisk formatering passerade även formatkontrollen.
 
-Grönt Prestanda och Kvalitet på PR:ens slutliga commit återstår att verifiera. Bonusen på 100 poäng räknas först när Prestanda är grönt i CI.
+Prestanda och Kvalitet är verifierat gröna för commit `f382fcd` i [CI-körningen](https://github.com/Thebeatkicks/utpost-perf-henri/actions/runs/49649495760). Med 100 bonuspoäng för grönt Prestanda blir resultatet 537 poäng utifrån den lokala mätningen. Även Bygg, Integration och Image passerade. Hela CI är däremot röd: Säkerhet misslyckades i npm audit på ett kritiskt fynd i MongoDB-drivrutinen. Trivy och ZAP kördes inte eftersom audit-steget stoppade jobbet. Säkerhetsfyndet återstår att hantera separat.
 
 ## Budgeten
 
